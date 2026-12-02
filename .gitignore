@@ -1,0 +1,9 @@
+.idea/
+*.iml
+target/
+out/
+data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
